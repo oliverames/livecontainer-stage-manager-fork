@@ -6,7 +6,7 @@
 
 ---
 
-> **Archived.** I'm not working on this fork anymore.
+> **Archived.** This was an experiment, and I'm done with it.
 
 This is my fork of [LiveContainer](https://github.com/LiveContainer/LiveContainer), which runs iOS apps without installing them. I used it to try app windows on an external display, a bit like Stage Manager on an iPad.
 
